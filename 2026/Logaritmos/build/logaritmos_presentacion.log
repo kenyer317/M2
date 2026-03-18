@@ -1,4 +1,4 @@
-This is pdfTeX, Version 3.141592653-2.6-1.40.26 (TeX Live 2024) (preloaded format=pdflatex 2024.9.25)  18 MAR 2026 15:00
+This is pdfTeX, Version 3.141592653-2.6-1.40.26 (TeX Live 2024) (preloaded format=pdflatex 2024.9.25)  18 MAR 2026 15:19
 entering extended mode
  restricted \write18 enabled.
  %&-line parsing enabled.
@@ -1331,51 +1331,95 @@ LaTeX Font Info:    Font shape `OT1/cmss/b/n' in size <6> not available
 (Font)              Font shape `OT1/cmss/bx/n' tried instead on input line 253.
 
 
+Overfull \vbox (25.28168pt too high) detected at line 253
+ []
+
+
 
 [37
 
 ]
+Overfull \vbox (25.28168pt too high) detected at line 253
+ []
+
+
 
 [38
 
 ]
+Overfull \vbox (25.28168pt too high) detected at line 253
+ []
+
+
 
 [39
 
 ]
+Overfull \vbox (25.28168pt too high) detected at line 253
+ []
+
+
 
 [40
 
 ]
+Overfull \vbox (25.28168pt too high) detected at line 253
+ []
+
+
 
 [41
 
 ]
+Overfull \vbox (25.28168pt too high) detected at line 253
+ []
+
+
 
 [42
 
 ]
+Overfull \vbox (25.28168pt too high) detected at line 253
+ []
+
+
 
 [43
 
 ]
+Overfull \vbox (25.28168pt too high) detected at line 253
+ []
+
+
 
 [44
 
 ]
+Overfull \vbox (25.28168pt too high) detected at line 253
+ []
+
+
 
 [45
 
 ]
+Overfull \vbox (25.28168pt too high) detected at line 253
+ []
+
+
 
 [46
 
 ]
+Overfull \vbox (25.28168pt too high) detected at line 253
+ []
+
+
 
 [47
 
 ]
-Overfull \vbox (14.76329pt too high) detected at line 286
+Overfull \vbox (25.28168pt too high) detected at line 253
  []
 
 
@@ -1383,7 +1427,7 @@ Overfull \vbox (14.76329pt too high) detected at line 286
 [48
 
 ]
-Overfull \vbox (14.76329pt too high) detected at line 286
+Overfull \vbox (25.28168pt too high) detected at line 253
  []
 
 
@@ -1391,7 +1435,7 @@ Overfull \vbox (14.76329pt too high) detected at line 286
 [49
 
 ]
-Overfull \vbox (14.76329pt too high) detected at line 286
+Overfull \vbox (25.28168pt too high) detected at line 253
  []
 
 
@@ -1399,7 +1443,7 @@ Overfull \vbox (14.76329pt too high) detected at line 286
 [50
 
 ]
-Overfull \vbox (14.76329pt too high) detected at line 286
+Overfull \vbox (25.28168pt too high) detected at line 253
  []
 
 
@@ -1407,7 +1451,7 @@ Overfull \vbox (14.76329pt too high) detected at line 286
 [51
 
 ]
-Overfull \vbox (14.76329pt too high) detected at line 286
+Overfull \vbox (25.28168pt too high) detected at line 253
  []
 
 
@@ -1447,62 +1491,62 @@ Overfull \vbox (14.76329pt too high) detected at line 286
 [56
 
 ]
+Overfull \vbox (14.76329pt too high) detected at line 286
+ []
+
+
 
 [57
 
 ]
+Overfull \vbox (14.76329pt too high) detected at line 286
+ []
+
+
 
 [58
 
 ]
+Overfull \vbox (14.76329pt too high) detected at line 286
+ []
+
+
 
 [59
 
 ]
+Overfull \vbox (14.76329pt too high) detected at line 286
+ []
+
+
 
 [60
 
 ]
+Overfull \vbox (14.76329pt too high) detected at line 286
+ []
+
+
 
 [61
 
 ]
-Overfull \vbox (1.1834pt too high) detected at line 341
- []
-
-
 
 [62
 
 ]
-Overfull \vbox (1.1834pt too high) detected at line 341
- []
-
-
 
 [63
 
 ]
-Overfull \vbox (1.1834pt too high) detected at line 341
- []
-
-
 
 [64
 
 ]
-Overfull \vbox (1.1834pt too high) detected at line 341
- []
-
-
 
 [65
 
 ]
-Overfull \vbox (1.1834pt too high) detected at line 341
- []
-
-
 
 [66
 
@@ -1563,7 +1607,7 @@ Overfull \vbox (1.1834pt too high) detected at line 341
 [73
 
 ]
-Overfull \vbox (15.10495pt too high) detected at line 365
+Overfull \vbox (1.1834pt too high) detected at line 341
  []
 
 
@@ -1571,7 +1615,7 @@ Overfull \vbox (15.10495pt too high) detected at line 365
 [74
 
 ]
-Overfull \vbox (15.10495pt too high) detected at line 365
+Overfull \vbox (1.1834pt too high) detected at line 341
  []
 
 
@@ -1579,7 +1623,7 @@ Overfull \vbox (15.10495pt too high) detected at line 365
 [75
 
 ]
-Overfull \vbox (15.10495pt too high) detected at line 365
+Overfull \vbox (1.1834pt too high) detected at line 341
  []
 
 
@@ -1587,7 +1631,7 @@ Overfull \vbox (15.10495pt too high) detected at line 365
 [76
 
 ]
-Overfull \vbox (15.10495pt too high) detected at line 365
+Overfull \vbox (1.1834pt too high) detected at line 341
  []
 
 
@@ -1595,7 +1639,7 @@ Overfull \vbox (15.10495pt too high) detected at line 365
 [77
 
 ]
-Overfull \vbox (15.10495pt too high) detected at line 365
+Overfull \vbox (1.1834pt too high) detected at line 341
  []
 
 
@@ -1619,22 +1663,42 @@ Overfull \vbox (15.10495pt too high) detected at line 365
 [80
 
 ]
+Overfull \vbox (15.10495pt too high) detected at line 365
+ []
+
+
 
 [81
 
 ]
+Overfull \vbox (15.10495pt too high) detected at line 365
+ []
+
+
 
 [82
 
 ]
+Overfull \vbox (15.10495pt too high) detected at line 365
+ []
+
+
 
 [83
 
 ]
+Overfull \vbox (15.10495pt too high) detected at line 365
+ []
+
+
 
 [84
 
 ]
+Overfull \vbox (15.10495pt too high) detected at line 365
+ []
+
+
 
 [85
 
@@ -1735,6 +1799,30 @@ Overfull \vbox (15.10495pt too high) detected at line 365
 [109
 
 ]
+
+[110
+
+]
+
+[111
+
+]
+
+[112
+
+]
+
+[113
+
+]
+
+[114
+
+]
+
+[115
+
+]
 \tf@nav=\write6
 \openout6 = `logaritmos_presentacion.nav'.
 
@@ -1754,10 +1842,10 @@ Package rerunfilecheck Info: File `logaritmos_presentacion.out' has not changed
 (rerunfilecheck)             Checksum: 9C27D286DA02E40ABFC75E6217CCDE47;149.
  ) 
 Here is how much of TeX's memory you used:
- 25862 strings out of 473579
- 518286 string characters out of 5732257
- 889824 words of memory out of 5000000
- 47997 multiletter control sequences out of 15000+600000
+ 25876 strings out of 473579
+ 518428 string characters out of 5732257
+ 889335 words of memory out of 5000000
+ 47999 multiletter control sequences out of 15000+600000
  581780 words of font info for 109 fonts, out of 8000000 for 9000
  1141 hyphenation exceptions out of 8191
  128i,21n,123p,1915b,1225s stack positions out of 10000i,1000n,20000p,200000b,200000s
@@ -1774,11 +1862,12 @@ live/2024/texmf-dist/fonts/type1/public/amsfonts/cm/cmssi8.pfb><c:/texlive/2024
 /texmf-dist/fonts/type1/public/amsfonts/cm/cmsy10.pfb><c:/texlive/2024/texmf-di
 st/fonts/type1/public/amsfonts/cm/cmsy8.pfb><c:/texlive/2024/texmf-dist/fonts/t
 ype1/public/amsfonts/symbols/msam10.pfb><c:/texlive/2024/texmf-dist/fonts/type1
-/public/cm-super/sfss1440.pfb>
-Output written on build/logaritmos_presentacion.pdf (109 pages, 333055 bytes).
+/public/amsfonts/symbols/msbm10.pfb><c:/texlive/2024/texmf-dist/fonts/type1/pub
+lic/cm-super/sfss1440.pfb>
+Output written on build/logaritmos_presentacion.pdf (115 pages, 344958 bytes).
 PDF statistics:
- 719 PDF objects out of 1000 (max. 8388607)
- 566 compressed objects within 6 object streams
- 220 named destinations out of 1000 (max. 500000)
+ 757 PDF objects out of 1000 (max. 8388607)
+ 596 compressed objects within 6 object streams
+ 232 named destinations out of 1000 (max. 500000)
  51 words of extra memory for PDF output out of 10000 (max. 10000000)
 
